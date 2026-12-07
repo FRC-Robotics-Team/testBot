@@ -28,7 +28,8 @@ public class Robot extends TimedRobot {
 
 
   private final CaitHello m_caitHello = new CaitHello();
-  
+    private final SavoldHello m_helloSavold = new SavoldHello();
+
   /** Called once at the beginning of the robot program. */
   public Robot() {
     SendableRegistry.addChild(m_robotDrive, m_leftDrive);
