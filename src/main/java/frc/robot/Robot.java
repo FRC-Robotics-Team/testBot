@@ -23,6 +23,7 @@ public class Robot extends TimedRobot {
       new DifferentialDrive(m_leftDrive::set, m_rightDrive::set);
   private final XboxController m_controller = new XboxController(0);
   private final Timer m_timer = new Timer();
+  private final HelloAdyson m_helloAdyson = new HelloAdyson();
 
   /** Called once at the beginning of the robot program. */
   public Robot() {
