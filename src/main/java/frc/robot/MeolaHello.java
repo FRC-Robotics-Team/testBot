@@ -1,15 +1,18 @@
 package frc.robot;
 
-public class MeolaHello {
-    private int count;
-    public MeolaHello() {
-        count = 0;
-    }
+import edu.wpi.first.wpilibj.smartdashboard.SmartDashboard;
+import edu.wpi.first.wpilibj2.command.SubsystemBase;
 
-    public void increase() {
-        count++;
-    }
-    public int getCount() {
-        return count;
-    }
+public class MeolaHello extends SubsystemBase {
+    private int counter = 0;
+
+  public MeolaHello() {
+    System.out.println("Meola subsystem initialized!");
+  }
+
+  @Override
+  public void periodic() {
+    counter++;
+    SmartDashboard.putNumber("Meola Counter", counter);
+  }
 }
