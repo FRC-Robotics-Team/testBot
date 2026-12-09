@@ -24,9 +24,8 @@ public class Robot extends TimedRobot {
   private final XboxController m_controller = new XboxController(0);
   private final Timer m_timer = new Timer();
   private final HelloAdyson m_helloAdyson = new HelloAdyson();
-
   private final CaitHello m_caitHello = new CaitHello();
-    private final SavoldHello m_helloSavold = new SavoldHello();
+  private final SavoldHello m_helloSavold = new SavoldHello();
 
   /** Called once at the beginning of the robot program. */
   public Robot() {
