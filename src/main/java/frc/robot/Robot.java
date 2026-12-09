@@ -10,6 +10,7 @@ import edu.wpi.first.wpilibj.Timer;
 import edu.wpi.first.wpilibj.XboxController;
 import edu.wpi.first.wpilibj.drive.DifferentialDrive;
 import edu.wpi.first.wpilibj.motorcontrol.PWMSparkMax;
+import edu.wpi.first.wpilibj2.command.CommandScheduler;
 
 /**
  * The methods in this class are called automatically corresponding to each mode, as described in
@@ -27,7 +28,7 @@ public class Robot extends TimedRobot {
   private final HelloAdyson m_helloAdyson = new HelloAdyson();
   private final CaitHello m_caitHello = new CaitHello();
   private final SavoldHello m_helloSavold = new SavoldHello();
-
+  private final MeolaHello m_helloMeola = new MeolaHello();
   /** Called once at the beginning of the robot program. */
   public Robot() {
     SendableRegistry.addChild(m_robotDrive, m_leftDrive);
@@ -65,6 +66,7 @@ public class Robot extends TimedRobot {
   @Override
   public void teleopPeriodic() {
     m_robotDrive.arcadeDrive(-m_controller.getLeftY(), -m_controller.getRightX());
+    CommandScheduler.getInstance().run(); //this line posts the values to the smartDashboard.
   }
 
   /** This function is called once each time the robot enters test mode. */
